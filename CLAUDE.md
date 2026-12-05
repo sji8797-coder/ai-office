@@ -12,7 +12,7 @@
 
 1. **공용 자료실을 쓸 수 있으면**(`my-artifacts` 스킬이 있고 `~/ai-library` 가 있거나, 클라우드 세션에서 `sji8797-coder/ai-library` 를 붙일 수 있음):
    `my-artifacts` 스킬의 `references/log.md` 대로 자료실 `logs/ai-office/<YYYY>/` 에 쓰고,
-   아티팩트 도구가 있으면 `references/claude-bridge.md` 6절대로 '내 메모장'의 '작업 기록' 폴더에도 같은 id 로 쓴다.
+   아티팩트 도구가 있으면 `references/claude-bridge.md` 5절대로 '내 메모장'의 '작업 기록' 폴더에도 같은 id 로 쓴다.
 2. **자료실을 쓸 수 없으면**: 예전처럼 `memo-log` 스킬을 따라 이 저장소의 `work-log/` 파일과 메모장에 남긴다.
    메모장에 쓸 수 없는 환경이면 파일만 남기고, 메모장은 건너뛰었다고 한 줄로 알린다.
 
