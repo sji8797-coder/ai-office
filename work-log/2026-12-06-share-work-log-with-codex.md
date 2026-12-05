@@ -1,6 +1,6 @@
 ---
 id: log-20261206-k5k7yr
-title: 2026. 12. 6. Codex와 작업 기록을 함께 쓰도록 설정
+title: 2026. 12. 6. Codex와 작업 기록 공유, 여러 AI가 같이 쓰는 공용 자료실 만들기
 created: 2026-12-06T02:42+09:00
 tool: claude
 branch: claude/blissful-cerf-d5iewo
@@ -9,24 +9,31 @@ branch: claude/blissful-cerf-d5iewo
 ## 요청한 것
 
 - Claude의 작업 기록 스킬을 Codex에서도 함께 쓸 수 있게 하기
-- 오래 쓰기 좋은 방식으로, 저장소 파일을 기록의 원본으로 두기
+- 내 아티팩트 자료를 Claude, Codex, Gemini, Antigravity가 어느 프로젝트에서든 같이 쓰도록 공용 GitHub 자료실을 설계하고, 추천안대로 완성까지 진행하기
 
 ## 한 일
 
-- **.agents/skills/work-log/SKILL.md**: Codex가 읽는 스킬. 작업 기록을 `work-log/` 폴더에 정해진 형식의 파일로 남긴다
-- **AGENTS.md**: Codex가 작업을 마치면 위 스킬을 따르도록 하는 규칙
-- **.claude/skills/memo-log/SKILL.md**: Claude도 파일을 먼저 쓰고 메모장에 옮기도록 고침. 다른 도구가 남긴 파일 중 메모장에 없는 것을 옮기는 단계 추가
-- **.claude/skills/memo-log/list-work-logs.sh**: 작업 폴더와 원격 브랜치에서 기록 파일을 모두 찾는 스크립트
-- **CLAUDE.md**: 바뀐 흐름에 맞게 규칙 수정
+- **.agents/skills/work-log/SKILL.md**, **AGENTS.md**: Codex가 `work-log/`에 기록 파일을 남기는 스킬과 규칙 ([PR #2](https://github.com/sji8797-coder/ai-office/pull/2), 합쳐짐)
+- **.claude/skills/memo-log/**: Claude가 파일을 먼저 쓰고 메모장에 옮기며, 다른 도구의 기록도 옮기도록 고침
+- 비공개 저장소 **ai-library**를 새로 만들어 아티팩트 자료를 내보냄: 모션 효과 83, 디자인 기준 58, 기술 15, 콘텐츠 10, 웹 스타일 59, 지식 40, 프로그램 9, 기획서 6, 프롬프트 1, 화면 시안 12, 작업 기록 32
+- 회사·고객 자료 6개와 개인 자료 1개는 내보내지 않고 목록에 `제외`로 적음. 룰렛·대시보드·Docs의 이름은 지우고 내보냄
+- 모든 AI가 같이 쓰는 **my-artifacts** 스킬, 내보내기·색인·검사 스크립트, 설치 스크립트(`install.sh`, `install.ps1`)를 넣음
+- **AGENTS.md**, **CLAUDE.md**: 공용 자료실이 있으면 기록을 자료실 `logs/ai-office/`에 남기고, 없으면 예전처럼 `work-log/`에 남기도록 고침
 
 ## 결과와 확인한 것
 
-- 스크립트를 실행해 이 기록 파일을 찾아내는 것을 확인함
-- 이 기록을 새 순서대로 메모장에 써서 들어간 것을 확인함
-- Codex가 스킬을 실제로 읽는지는 이 환경에 Codex가 없어 확인하지 못함
-- [PR #2](https://github.com/sji8797-coder/ai-office/pull/2)를 만들어 main에 합칠 준비를 함
+- Codex가 `work-log/`에 기록을 남기는 것을 사용자가 확인함
+- 자료 수가 아티팩트 원본과 맞고, 검사 스크립트(머리말, 비밀값, 제외 자료)를 통과함
+- 시연 화면 14개를 브라우저로 열어 오류 없이 뜨는 것을 확인함
+- 설치 스크립트(맥·리눅스용)를 가짜 홈 폴더에서 설치·다시 설치·제거까지 확인함. 윈도우용은 이 환경에서 실행하지 못해 확인하지 못함
+- 아티팩트 40개의 버전이 작업 전후로 같음(아티팩트는 바꾸지 않음)
 
 ## 남은 일
 
-- [ ] PR #2를 main에 합치기 (합쳐야 Codex가 새 규칙을 읽는다)
-- [ ] Codex에서 작업을 하나 해 보고 `work-log/`에 파일이 생기는지 확인
+- [x] PR #2를 main에 합치기
+- [x] Codex에서 작업을 하나 해 보고 `work-log/`에 파일이 생기는지 확인
+- [ ] PC에서 ai-library를 받고 설치 스크립트 실행
+- [ ] claude.ai 설정에 my-artifacts 스킬 zip 올리기
+- [ ] 이 저장소의 정리 PR 확인 후 합치기
+- [ ] PC의 공통 개발 지침과 지식 노트 원본을 자료실로 옮길지 정하기
+- [ ] 웹 스타일 쇼룸의 터미널 스킨 영상 경로 오류, 통합 실험실, 빈 아티팩트 2개 정리 여부 정하기
