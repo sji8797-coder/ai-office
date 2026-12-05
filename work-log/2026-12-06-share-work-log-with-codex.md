@@ -24,8 +24,9 @@ branch: claude/blissful-cerf-d5iewo
 - 스크립트를 실행해 이 기록 파일을 찾아내는 것을 확인함
 - 이 기록을 새 순서대로 메모장에 써서 들어간 것을 확인함
 - Codex가 스킬을 실제로 읽는지는 이 환경에 Codex가 없어 확인하지 못함
+- [PR #2](https://github.com/sji8797-coder/ai-office/pull/2)를 만들어 main에 합칠 준비를 함
 
 ## 남은 일
 
-- [ ] 이 브랜치를 main에 합치기 (합쳐야 Codex가 새 규칙을 읽는다)
+- [ ] PR #2를 main에 합치기 (합쳐야 Codex가 새 규칙을 읽는다)
 - [ ] Codex에서 작업을 하나 해 보고 `work-log/`에 파일이 생기는지 확인
