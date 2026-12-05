@@ -17,8 +17,8 @@ branch: claude/blissful-cerf-d5iewo
 - **.claude/skills/memo-log/**: Claude가 파일을 먼저 쓰고 메모장에 옮기며, 다른 도구의 기록도 옮기도록 고침
 - 비공개 저장소 **ai-library**를 새로 만들어 아티팩트 자료를 내보냄: 모션 효과 83, 디자인 기준 58, 기술 15, 콘텐츠 10, 웹 스타일 59, 지식 40, 프로그램 9, 기획서 6, 프롬프트 1, 화면 시안 12, 작업 기록 32
 - 회사·고객 자료 6개와 개인 자료 1개는 내보내지 않고 목록에 `제외`로 적음. 룰렛·대시보드·Docs의 이름은 지우고 내보냄
-- 모든 AI가 같이 쓰는 **my-artifacts** 스킬, 내보내기·색인·검사 스크립트, 설치 스크립트(`install.sh`, `install.ps1`)를 넣음
-- **AGENTS.md**, **CLAUDE.md**: 공용 자료실이 있으면 기록을 자료실 `logs/ai-office/`에 남기고, 없으면 예전처럼 `work-log/`에 남기도록 고침
+- 모든 AI가 같이 쓰는 **my-artifacts** 스킬, 내보내기·색인·검사 스크립트, 설치 스크립트(`install.sh`, `install.ps1`)를 넣음. 다른 AI 역할의 시험 에이전트로 스킬을 따라 해 보게 하고 헷갈린 곳을 고침
+- **AGENTS.md**, **CLAUDE.md**: 공용 자료실이 있으면 기록을 자료실 `logs/ai-office/`에 남기고, 없으면 예전처럼 `work-log/`에 남기도록 고침(작업 브랜치에만 올림)
 
 ## 결과와 확인한 것
 
@@ -34,6 +34,6 @@ branch: claude/blissful-cerf-d5iewo
 - [x] Codex에서 작업을 하나 해 보고 `work-log/`에 파일이 생기는지 확인
 - [ ] PC에서 ai-library를 받고 설치 스크립트 실행
 - [ ] claude.ai 설정에 my-artifacts 스킬 zip 올리기
-- [ ] 이 저장소의 정리 PR 확인 후 합치기
+- [ ] ai-office 규칙 변경(작업 브랜치) 확인 후 PR로 합칠지 정하기
 - [ ] PC의 공통 개발 지침과 지식 노트 원본을 자료실로 옮길지 정하기
 - [ ] 웹 스타일 쇼룸의 터미널 스킨 영상 경로 오류, 통합 실험실, 빈 아티팩트 2개 정리 여부 정하기
